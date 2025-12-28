@@ -1,0 +1,6 @@
+Scenario,Description,Portfolio P&L,Portfolio P&L %,Stressed Value
+equity_crash,2008-style equity crash with flight to quality,-10.049999999999999,-0.10049999999999999,89.95
+yield_curve_shock,"Long-term rates surge, short rates stable",-7.600000000000001,-0.07600000000000001,92.4
+risk_off,Generalized risk aversion,-5.3999999999999995,-0.05399999999999999,94.6
+dollar_strength,Aggressive dollar appreciation,-5.3,-0.053,94.7
+inflation_shock,Rising inflation with commodity surge,-3.7999999999999994,-0.03799999999999999,96.2
